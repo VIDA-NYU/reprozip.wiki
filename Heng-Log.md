@@ -40,8 +40,8 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 ### Friday May 23, 2017
 
-* Reviewed and compared the new JSON file and old JSON files that Rami sent me. 
-* Composted a list of questions and suggestions to go over with Rami on Tuesday.
+* Reviewed and compared the new JSON file and old JSON files that Remi sent me. 
+* Composted a list of questions and suggestions to go over with Remi on Tuesday.
 * Inprogress, enhancing the existing design to reflect the new JSON file format. 
 * The goal for next week:  Finalized the design and start coding for the first iteration.
 
