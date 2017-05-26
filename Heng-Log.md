@@ -4,10 +4,6 @@ Date
 Log of what you've done during the week (can be a bulleted list or as detailed as you want).
 
 ---
-Date
-Log of what you've done during the week (can be a bulleted list or as detailed as you want).
-
----
 
 # Week 1
 ### Monday May 22, 2017
