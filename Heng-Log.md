@@ -9,7 +9,7 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 ---
 
-#Week 1
+# Week 1
 ### Monday May 22, 2017
 
 * Went over the initial given ReproZip Data and got the idea of how to map data with visualization
@@ -24,4 +24,11 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 ### Tuesday May 23, 2017
 
 * Tried out the online D3 examples of Tree, Network and Arc Diagrams. Realized, the existing common diagram structure can not fully represent what we need to present from ReproZip trace. 
-* Taking the consideration of Remi's suggestion on the timeline design for performance comparison for future development. Since this approach does add value for visualizing the provenance graph, I started to 
+* Taking the consideration of Remi's suggestion on the timeline design for performance comparison for future development. Since this approach does add value for visualizing the provenance graph, I started to draft a markup that is suitable for ReproZip trace
+*Drafted the following markups by recreated the bash-count and digits-io diagram with the new design
+![Digits-io comparison](https://matrix.org/_matrix/media/v1/download/matrix.org/eYukBRgVvUUZCwyGkFFFQxYe)
+Digits-io comparison with the previous design.
+![Bash-count comparison](https://matrix.org/_matrix/media/v1/download/matrix.org/ZFhnlnKofvBiPgXJJyPmEqLI)
+Bash-count comparison with the previous design.
+
+
