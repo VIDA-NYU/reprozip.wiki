@@ -21,6 +21,9 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
     - Arc Diagram Examples:  [D3 Arc Diagram](http://bl.ocks.org/enjoylife/4e435d329c2c743da33e) , [Similar Diversity](http://similardiversity.net/)
 
 
+
+
+
 ### Tuesday May 23, 2017
 
 * Tried out the online D3 examples of Tree, Network and Arc Diagrams. Realized, the existing common diagram structure can not fully represent what we need to present from ReproZip trace. 
@@ -30,5 +33,19 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 > Digits-io comparison with the previous design.
 ![Bash-count comparison](https://matrix.org/_matrix/media/v1/download/matrix.org/ZFhnlnKofvBiPgXJJyPmEqLI)
 > Bash-count comparison with the previous design.
+
+
+
+
+
+### Friday May 23, 2017
+
+* Reviewed and compared the new JSON file and old JSON files that Rami sent me. 
+* Composted a list of questions and suggestions to go over with Rami on Tuesday.
+* Inprogress, enhancing the existing design to reflect the new JSON file format. 
+* The goal for next week:  Finalized the design and start coding for the first iteration.
+
+
+
 
 
