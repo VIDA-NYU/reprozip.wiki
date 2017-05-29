@@ -1,5 +1,4 @@
-On Fridays, please devote at least a half hour to reflect on the work you've done over the previous week. Please use this format:
-
+------------------------------------------------------------------------------------------------------------------------
 # Friday 05/26/2017
 
 ## 1. Dtrace and Dtruss
@@ -51,9 +50,5 @@ Besides above repo what I tried.
 * Installing `brew install dpkg` [fakeroot comes with dpkg]. 
 
 None of those seemed to be working as promised. Remi pointed out It might be because of SIP. I disabled SIP completely and then tried. No luck so far.
+-------------------------------------------------------------------------------------------------------------------------
 
----
-Date
-Log of what you've done during the week (can be a bulleted list or as detailed as you want).
-
----
