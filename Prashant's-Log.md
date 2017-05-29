@@ -40,7 +40,7 @@ Again the problem remains same. We can not automate the process. User has follow
 
 I read the apple docs for `Drtuss` and `Dtrace`, nothing seems to come up which can help us in the regard. May be I am missing something. I am new to OS X, I have used it only once or twice. I can discuss it with Remi next week. 
 
-## Fakeroot
+## 2. Fakeroot
 
 I have tried to use the Fakeroot from the following [repository](https://github.com/mackyle/fakeroot). As you can see on the github page of the repository. 
 It says OS X El Captian is not supported. 
