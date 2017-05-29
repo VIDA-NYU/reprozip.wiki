@@ -50,5 +50,6 @@ Besides above repo what I tried.
 * Installing `brew install dpkg` [fakeroot comes with dpkg]. 
 
 None of those seemed to be working as promised. Remi pointed out It might be because of SIP. I disabled SIP completely and then tried. No luck so far.
+
 -------------------------------------------------------------------------------------------------------------------------
 
