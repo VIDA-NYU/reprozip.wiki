@@ -53,3 +53,25 @@ None of those seemed to be working as promised. Remi pointed out It might be bec
 
 -------------------------------------------------------------------------------------------------------------------------
 
+
+------------------------------------------------------------------------------------------------------------------------
+# Friday 06/02/2017
+
+## 2. Code Injection
+In order to trace calls we tried C code injection. I came across these resources which got me started.
+
+* [mach_override](https://github.com/rentzsch/mach_override)
+* [DYLD Library Injection and Interpose](http://tlrobinson.net/blog/2007/12/overriding-library-functions-in-mac-os-x-the-easy-way-dyld_insert_libraries/)
+
+I tried both the approaches, in the first one the code compilation issue was daunting. it needed specific architecture to work on. In the second approach I wrote a small C program which overrides these functions
+* open
+* read
+* fopen
+
+The problem remains same, if I inject libraries after disabling SIP, it works otherwise it won't work. Except we copy the binaries from system directories to local directories and then inject libs. I am working on other approach which remi told me to take a look at [Binary Run](http://www.subreption.com/blog/2009/02/runtime-binary-loading-via-the-dynamic-loader-on-apple-mac-os-x.html). 
+
+
+
+
+
+
