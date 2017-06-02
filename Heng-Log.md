@@ -44,4 +44,28 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 
 
+---
+
+# Week 2
+### Tuesday May 30, 2017
+* Reviewed and compared the new JSON file and old JSON files that Remi sent me. 
+* Composted a list of questions and suggestions to go over with Remi on Tuesday.
+
+
+### Wednesday May 31, 2017
+* Reviewed and compared the new JSON file and old JSON files that Remi sent me. 
+* Composted a list of questions and suggestions to go over with Remi on Tuesday.
+
+
+### Friday June 2, 2017
+* Updated and enhanced the working prototype and uploaded to my personal Github for hosting. The gh-pages can be found [here](https://heng2j.github.io/ViDA-NYU-reprozip-ReProZip_Provenance_Graph/), please take a look.
+
+![Here is the demo for stacked-up-website](https://matrix.org/_matrix/media/v1/download/matrix.org/AqJkjEfdeANdGUvhDvpwZdWG)
+
+
+
+ 
+* Reviewed the new json files with timestamps. Will start to look into how to incorporate the timestamp into the working prototype next week.
+
+
 
