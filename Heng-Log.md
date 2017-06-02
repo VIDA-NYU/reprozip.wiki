@@ -44,17 +44,22 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 
 
+
+
 ---
 
 # Week 2
 ### Tuesday May 30, 2017
-* Reviewed and compared the new JSON file and old JSON files that Remi sent me. 
-* Composted a list of questions and suggestions to go over with Remi on Tuesday.
+* Reviewed and updated the visual markups. Created multiple markups to figure out what can be done and what should not. 
+* Discovered few bugs from reprounzip(ex. Python regression that prevent reprounzip graph to generate the provenance graph in Python 3.6).
+* Reproduced and generated the provenance graph for multiple experiments from the [Reprozip Examples Page](https://examples.reprozip.org/) to get the better understanding of different varieties of provenance graph.
 
 
 ### Wednesday May 31, 2017
-* Reviewed and compared the new JSON file and old JSON files that Remi sent me. 
-* Composted a list of questions and suggestions to go over with Remi on Tuesday.
+* Reviewed D3 tree diagram data structure and coded the functions to map the data from the json files to the D3 specified data structure. 
+* Started coding on a working prototype:
+![Screenshot of the working prototype](https://matrix.org/_matrix/media/v1/download/matrix.org/roEbwIGhRzIRJNPeMERzhbsl)
+
 
 
 ### Friday June 2, 2017
@@ -62,10 +67,7 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 ![Here is the demo for stacked-up-website](https://matrix.org/_matrix/media/v1/download/matrix.org/AqJkjEfdeANdGUvhDvpwZdWG)
 
-
-
- 
-* Reviewed the new json files with timestamps. Will start to look into how to incorporate the timestamp into the working prototype next week.
-
+* Reviewed the new json files with timestamps. I will start to look into how to incorporate the timestamp into the working prototype next week.
+* For next week, I will need to revisit the markups with the new updates. And I will start working on the how to visualize the files and incorporate the time stamp into this working prototype
 
 
