@@ -14,7 +14,7 @@ Let me go through both of these approaches one by one. I will discuss merits and
 
 ### Disable SIP (Completely or Partially)
 1. Disable completely
-> ( Caution could be dangerous at least that is what apple is saying)
+>  Caution, could be dangerous!! at least that's what Apple is saying.
 The process itself is not very complected, but the only problem is we can't automate this process. 
 
 * Restart Your Mac Computer.
