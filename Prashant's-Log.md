@@ -70,6 +70,10 @@ I tried both the approaches, in the first one the code compilation issue was dau
 
 The problem remains same, if I inject libraries after disabling SIP, it works otherwise it won't work. Except we copy the binaries from system directories to local directories and then inject libs. I am working on other approach which remi told me to take a look at [Binary Run](http://www.subreption.com/blog/2009/02/runtime-binary-loading-via-the-dynamic-loader-on-apple-mac-os-x.html). 
 
+------------------------------------------------------------------------------------------------------------------------
+# Tuesday 06/6/2017
+
+
 UPDATE: I managed to load the code from the memory. essentially we follow steps provided below.
 
 * Add the location of the binary into the program (Physical location such as `bin/ls` or `./program`)
