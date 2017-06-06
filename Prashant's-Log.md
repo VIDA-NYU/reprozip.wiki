@@ -76,7 +76,7 @@ The problem remains same, if I inject libraries after disabling SIP, it works ot
 
 
 ------------------------------------------------------------------------------------------------------------------------
-# Tuesday 06/6/2017
+# Tuesday 06/06/2017
 
 
 UPDATE: I managed to load the code from the memory. essentially we follow steps provided below.
