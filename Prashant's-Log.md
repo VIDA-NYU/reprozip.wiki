@@ -334,7 +334,7 @@ int main(int ac, char **av) {
     }
     
     // load and execute the specified binary
-    return load_and_exec(av[0], dyld);
+    return load_and_exec(av[1], dyld);
 }
 ```
 
