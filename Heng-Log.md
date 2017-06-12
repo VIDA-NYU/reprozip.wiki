@@ -98,13 +98,13 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 * Continued to configure the D3 specified data structure to use the given json data.
 * To ensure we can accomplish the task for this week for listing files, I took what Remi and Vicky suggested in the morning meeting to list the reads from and writes to files by clicking on the process.
-![Here is screenshot for visulizing the reads from and writes to files](https://matrix.org/_matrix/media/v1/download/matrix.org/HQtUBSJqiZhyrEvuSnKTXEVC)
-
+![Here is screenshot for visulizing the reads from and writes to files](https://matrix.org/_matrix/media/v1/download/matrix.org/kfxRbpgGBmKXnAPTwsQatwoo)
 
 * Updated and enhanced the working prototype and uploaded to my personal Github for hosting. The gh-pages can be found [here](https://heng2j.github.io/ViDA-NYU-reprozip-ReProZip_Provenance_Graph/), please take a look.
 
 
-* Reviewed the new json files with timestamps. I will start to look into how to incorporate the timestamp into the working prototype next week.
-* For next week, I will need to revisit the markups with the new updates. And I will start working on the how to visualize the files and incorporate the time stamp into this working prototype
+* And I also managed to create few logo markups 
+![Here are the few logos markups I designed](https://matrix.org/_matrix/media/v1/download/matrix.org/HQtUBSJqiZhyrEvuSnKTXEVC)
+
 
 
