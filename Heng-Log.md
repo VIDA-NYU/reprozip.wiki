@@ -71,3 +71,40 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 * For next week, I will need to revisit the markups with the new updates. And I will start working on the how to visualize the files and incorporate the time stamp into this working prototype
 
 
+
+
+
+---
+
+# Week 3
+### Monday June 5th, 2017
+* Updated our visualization with mouse over to show the "description" details and enhanced our code to handle double click / single click for future interaction development
+* Created the initial draft for our RaproZip Logo:
+![Repro Zip Logo 1st Draft:](https://matrix.org/_matrix/media/v1/download/matrix.org/JtcdCtjrefxkovmHnXyVSdQT)
+
+
+
+### Thursday June 8th, 2017
+* Designed the markedup for how to visualize files in the provenance graphs. After some research, I decided to achieve the visualization by using the force layout from D3.
+![Design and markedup ](https://matrix.org/_matrix/media/v1/download/matrix.org/YScCuLLNrGyTRZHHgKdYUPeW)
+
+* Studying force layout from D3.  
+* Started coding on on the force layout:
+![Trying to use force layout to represent files in the provenance graph](https://matrix.org/_matrix/media/v1/download/matrix.org/wiBpkWmZtGLdazIeZjLsSsXM)
+
+
+
+### Friday June 9th, 2017
+
+* Continued to configure the D3 specified data structure to use the given json data.
+* To ensure we can accomplish the task for this week for listing files, I took what Remi and Vicky suggested in the morning meeting to list the reads from and writes to files by clicking on the process.
+![Here is screenshot for visulizing the reads from and writes to files](https://matrix.org/_matrix/media/v1/download/matrix.org/HQtUBSJqiZhyrEvuSnKTXEVC)
+
+
+* Updated and enhanced the working prototype and uploaded to my personal Github for hosting. The gh-pages can be found [here](https://heng2j.github.io/ViDA-NYU-reprozip-ReProZip_Provenance_Graph/), please take a look.
+
+
+* Reviewed the new json files with timestamps. I will start to look into how to incorporate the timestamp into the working prototype next week.
+* For next week, I will need to revisit the markups with the new updates. And I will start working on the how to visualize the files and incorporate the time stamp into this working prototype
+
+
