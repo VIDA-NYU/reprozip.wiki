@@ -108,3 +108,29 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 
 
+
+
+
+
+---
+
+# Week 4
+### Monday June 12th, 2017
+* Updated our visualization to show the time on the timeline by using the timestamps on the the json file.
+![Time line to show the duration between 2 proccess:](https://matrix.org/_matrix/media/v1/download/matrix.org/IpDGKjeaqptjaiucuSbHnKYo)
+
+
+
+### Thursday June 15th, 2017
+* Designed the markedup for side panel by studying the best practices from The Webby Awards. After some research, I decided to achieve the visualization by using the navigation panel from The Intercept_. (https://theintercept.com) 
+![The initial version fo the side panel ](https://matrix.org/_matrix/media/v1/download/matrix.org/bapYlvsttBLeLmRXwapxhGGj)
+
+
+### Friday June 16th, 2017
+
+* Tried to fix the bug of the time line not align with the tree diagram when collapsed and expanded the diagram from the nodes that is 1 level down from the very last node that just expanded. This bug should be able to fix by next Monday.
+* Updating side panel to let a range of files to group by the shortest common path. I designed he algorithm and implementing it on the coming Monday. 
+* I have designed another set of ReproZip logos markups with the team's feedbacks. Please take a look:
+![Here are the few logos markups I designed](https://matrix.org/_matrix/media/v1/download/matrix.org/BxfBqafqyugoYWsAgusktAaF)
+
+
