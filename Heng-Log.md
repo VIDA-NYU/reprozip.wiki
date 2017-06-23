@@ -134,3 +134,31 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 ![Here are the few logos markups I designed](https://matrix.org/_matrix/media/v1/download/matrix.org/BxfBqafqyugoYWsAgusktAaF)
 
 
+---
+
+# Week 5
+### Monday June 19th, 2017
+* Implemented the data-structure group files by the shortest common path
+![Files are grouped by shortest common path:](https://matrix.org/_matrix/media/v1/download/matrix.org/UnNMEAhqOZFLGqlAVcFWEHhe)
+
+
+### Tuesday June 20th, 2017
+* Implemented the data-structure for files. We now can use the file objects that contain the meta data 
+![Data Structure to show the meta data for each file:](https://matrix.org/_matrix/media/v1/download/matrix.org/yBCITGMgvBzyuSjnLlXMApGP)
+
+
+
+### Thursday June 22th, 2017
+* Update and enhanced the side bar to incorporate with the data-structure of both files and group of files.
+* Added /visualize the commands that the selected process use to the side panel
+
+
+### Friday June 23th, 2017
+
+* Continue working on the file search function 
+* Work on shorten the file path within the group of listing files
+* Working on double click to select the entire file with their proper path incase if user wants to copy and paste the file path for other usage
+
+
+
+
