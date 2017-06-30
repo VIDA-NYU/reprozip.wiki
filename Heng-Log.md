@@ -164,7 +164,7 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 ### Monday June 26th, 2017
 * Modified the timeline to show the total time and the duration for the current selected process. 
 * The length of duration of process on the timeline is now based on the ratio to the total time took for the entire experiment instead of the length of the expended process that show  on the network graph. 
-![Updated Time Line:](https://matrix.org/_matrix/media/v1/download/matrix.org/KYSyGiABLHLRRFbhvFFHERKqe)
+![Updated Time Line:](https://matrix.org/_matrix/media/v1/download/matrix.org/KYSyGiABLHLRRFbhvFFHERKq)
 
 
 ### Tuesday June 27th, 2017
