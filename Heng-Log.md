@@ -160,5 +160,29 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 * Working on double click to select the entire file with their proper path incase if user wants to copy and paste the file path for other usage
 
 
+# Week 6
+### Monday June 26th, 2017
+* Modified the timeline to show the total time and the duration for the current selected process. 
+* The length of duration of process on the timeline is now based on the ratio to the total time took for the entire experiment instead of the length of the expended process that show  on the network graph. 
+![Updated Time Line:](https://matrix.org/_matrix/media/v1/download/matrix.org/KYSyGiABLHLRRFbhvFFHERKqe)
 
+
+### Tuesday June 27th, 2017
+* Got stuck on figuring out why a function was not executing from the expected order. It was due to "d3.json method is asynchronous, which means that after you call d3.json(), the code afterwards will execute first before the function inside the d3.json method has finished." 
+* The issue from above was fixed by the end of the day. And which helps to make the progress to fix a road block in the data structure for the visualization.
+
+
+
+
+### Thursday June 29th, 2017
+* Added "Associated Packages" in the sidebar when a process is selected
+* Visualizing the packages and able to make the visulizing the connections between packages and processes.
+![Packages & Processes relationship visualization 1:](https://matrix.org/_matrix/media/v1/download/matrix.org/amwoIMMAqTNyKXCJEAKHNFtF)
+
+![Packages & Processes relationship visualization 2:](https://matrix.org/_matrix/media/v1/download/matrix.org/ZpIWkBVwDHFlssBrTGlmyHRJ)
+
+
+
+### Friday June 30th, 2017
+* Trying to figure out why the links between connecting forces nodes were not displaying. Will continue to figure this out on Monday 
 
