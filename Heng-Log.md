@@ -186,3 +186,30 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 ### Friday June 30th, 2017
 * Trying to figure out why the links between connecting forces nodes were not displaying. Will continue to figure this out on Monday 
 
+
+
+# Week 7
+### Monday July 3rd, 2017
+* Morning: Tried to visualize the links to connected the packages to the process. But the position is still a bit off not able to drag the package around yet. 
+* Afternoon: Set up the back-end environment for the dictionary of files 
+
+
+### Wednesday July 5th, 2017
+* Morning: Completed the updates for the sidebar to include list of packages and files within. 
+![list of packages and files with in:](https://matrix.org/_matrix/media/v1/download/matrix.org/DHvpiWfUXFlwsxZeUGobJpTV)
+* Afternoon: Still tried to connect the links to force nodes
+![created links to connect force nodes:](https://matrix.org/_matrix/media/v1/download/matrix.org/BrZWrFyNafagXjcbKtCBwoRh)
+
+
+### Thursday July 6th, 2017
+* Morning: Continue to work on connection the links
+![Packages & Processes relationship visualization 2:](https://matrix.org/_matrix/media/v1/download/matrix.org/zxFwnZJkOLxwEqRkiVyzBeMH)
+* Afternoon: Enhance the side bar's search function and automatically adjust the visualization's width when open or close the sidebar 
+![Updated Sidebar:]
+(https://matrix.org/_matrix/media/v1/download/matrix.org/zxFwnZJkOLxwEqRkiVyzBeMH)
+
+
+
+### Friday July 7th, 2017
+* Refactoring the code and had code review with Remi
+
