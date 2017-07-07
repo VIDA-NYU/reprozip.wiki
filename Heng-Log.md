@@ -205,8 +205,7 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 * Morning: Continue to work on connection the links
 ![Packages & Processes relationship visualization 2:](https://matrix.org/_matrix/media/v1/download/matrix.org/zxFwnZJkOLxwEqRkiVyzBeMH)
 * Afternoon: Enhance the side bar's search function and automatically adjust the visualization's width when open or close the sidebar 
-![Updated Sidebar:]
-(https://matrix.org/_matrix/media/v1/download/matrix.org/zxFwnZJkOLxwEqRkiVyzBeMH)
+![Updated sidebar:](https://matrix.org/_matrix/media/v1/download/matrix.org/zxFwnZJkOLxwEqRkiVyzBeMH)
 
 
 
