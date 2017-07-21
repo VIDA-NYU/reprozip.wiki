@@ -212,3 +212,14 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 ### Friday July 7th, 2017
 * Refactoring the code and had code review with Remi
 
+
+# Week 8
+* Able to link packages with associated processes and display the links. But when move the packages, the links did not follow
+![Linked packages with associated processes:](https://matrix.org/_matrix/media/v1/download/matrix.org/aWNUvsfkDiFHPbBUMrdtDXib)
+* Finally, wired the packages with the processes. When moving the packages, the links that connected to the process will move alongside.
+![Linked packages with associated processes:](https://matrix.org/_matrix/media/v1/download/matrix.org/GVTNSovpRJHmnWNtTKktwksH)
+
+
+
+
+
