@@ -221,5 +221,13 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 
 
+# Week 9
+* Tried to put packages on the right hand side. But the result was not looking as expected
+![Put packages on the right hand side:](https://matrix.org/_matrix/media/v1/download/matrix.org/BbzzkFKYxESSHZZmNlDSMYpV)
+* Keep packages on the top and added an margin on top so the network graph will not cross over to the packages.
+![Margin on top:]
+(https://matrix.org/_matrix/media/v1/download/matrix.org/DxlxLKnhXkFMEWZPiArDsaRd)
+
+
 
 
