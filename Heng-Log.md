@@ -214,6 +214,7 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 
 # Week 8
+July 10th - July 14th
 * Able to link packages with associated processes and display the links. But when move the packages, the links did not follow
 ![Linked packages with associated processes:](https://matrix.org/_matrix/media/v1/download/matrix.org/aWNUvsfkDiFHPbBUMrdtDXib)
 * Finally, wired the packages with the processes. When moving the packages, the links that connected to the process will move alongside.
@@ -222,6 +223,7 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 
 
 # Week 9
+July 17th - July 21st
 * Tried to put packages on the right hand side. But the result was not looking as expected
 ![Put packages on the right hand side:](https://matrix.org/_matrix/media/v1/download/matrix.org/BbzzkFKYxESSHZZmNlDSMYpV)
 * Keep packages on the top and added an margin on top so the network graph will not cross over to the packages.
@@ -229,4 +231,24 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 * Researching on how to make large scope changes via user interaction (ex. check boxes). Researched on using react js, jQuery and bootstrap 
 
 
+# Week 10
+### Monday July 24th, 2017
+* Managed to accomplish "check boxes for specific packages to show/hide"  alongside with all the neccessary setups 
+![check boxes for specific packages to show/hide:](https://matrix.org/_matrix/media/v1/download/matrix.org/mcvTBtBURxzmtcDkbiLUCedu)
+
+
+### Wednesday July 26th, 2017
+* Morning: Completed the updates for the sidebar to include list of packages and files within. 
+
+* Afternoon: Still tried to connect the links to force nodes
+![created links to connect force nodes:](https://matrix.org/_matrix/media/v1/download/matrix.org/QOyaddWMdhDfLJdOVUXaLxPq)
+
+
+### Thursday July 17th, 2017
+* Evaluate the value and effort to build between "When a parent process is selected, show pkgs used by children" and "show all associated process from selected package"
+
+
+
+### Friday July 7th, 2017
+* Build up the back-end structure to connect all associated process from selected package and attempted to visualize it.
 
