@@ -252,3 +252,25 @@ July 17th - July 21st
 ### Friday July 7th, 2017
 * Build up the back-end structure to connect all associated process from selected package and attempted to visualize it.
 
+
+
+# Week 11
+### Monday July 31st, 2017
+* Managed to accomplish "Export as PNG & SVG" with NYTimes svg-crowbar
+* Managed to accomplish "When you click on a package, have it connect to the processes"  
+![When you click on a package, have it connect to the processes:](https://matrix.org/_matrix/media/v1/download/matrix.org/HRhopKLbeMqIgpaJxCpqaeLY)
+
+
+### Wednesday August 2nd, 2017
+* Managed to accomplish "Use new "sections" from JSON to color packages"  
+![Use new "sections" from JSON to color packages:](https://matrix.org/_matrix/media/v1/download/matrix.org/uxkynTzgYerlfhXbGPCkhAGz)
+
+
+### Thursday August 3rd, 2017
+* Continue to refactor the code and update the comments
+* Further updated the sidebar for better look and feel
+![Further updated the sidebar for better look and feel:](https://matrix.org/_matrix/media/v1/download/matrix.org/GBZbgWEgwOZKSppXcxbregTq)
+
+
+
+
