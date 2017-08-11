@@ -274,3 +274,25 @@ July 17th - July 21st
 
 
 
+# Week 12
+### Monday August 7th, 2017
+*Fixed the issues for both "expandable views in the sidebar: first entry doesn't have the hover effect" and "probably shouldn't be a hover on associated packages? (there are not links and don't have tooltips)"
+* Managed to accomplish "When you click on a package, have it connect to the processes"  
+![Fixed the issues:](https://matrix.org/_matrix/media/v1/download/matrix.org/kJTpkLpTytJowpNWoruamwiK)
+
+
+
+### Wednesday August 9th, 2017
+* Changed the in focus toggle to take immediate effect when focus toggle is on  
+![Focus effect on immediately:](https://matrix.org/_matrix/media/v1/download/matrix.org/SZVsaLLmTjcsnVElIVCdCpmf)
+
+### Thursday August 10th, 2017
+* Updated the visualization according to Fernando's comments  
+![Focus effect on immediately:](https://matrix.org/_matrix/media/v1/download/matrix.org/xBfKDfuicsnTpofHnwhwGsVA)
+* Continue to work on code refactoring according to Remi's comments
+
+
+### Friday August 11th, 2017
+* Continue to work on code refactoring according to Remi's comments
+
+
