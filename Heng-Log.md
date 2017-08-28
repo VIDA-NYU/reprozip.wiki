@@ -296,3 +296,54 @@ July 17th - July 21st
 * Continue to work on code refactoring according to Remi's comments
 
 
+
+
+# Week 13
+### Monday August 14th, 2017
+*Fixed: 
+* Remove '/' at beginning of non-top-level paths
+* Side bar show/hide icons are reversed
+* Add button to show all package edges
+* Resizing Window using $(window).resize() — Still need to review with Remi
+* Differentiate double-click & single-click functions 
+![Fixed the issues:](https://matrix.org/_matrix/media/v1/download/matrix.org/hrSfIaSIkYnpHojPWkhbbioE)
+
+### Tuesday August 15th, 2017
+* Code review with Remi
+
+### Wednesday August 15th, 2017
+* Tried to use append the nodes into another 'g' elements so they will be appearing on top of the edges, however, it is not able to achieve what we wanted, so I will take further investigation on it.
+* Setting the length of the timeline according to the max longest path for each tree diagram.  
+![Focus effect on immediately:](https://matrix.org/_matrix/media/v1/download/matrix.org/BKNLxjIppNKhNdWjZrjDOrzE)
+![Focus effect on immediately:](https://matrix.org/_matrix/media/v1/download/matrix.org/CcpZSCcgGBxXggtDqQGmoqOd)
+
+
+### Friday August 18th, 2017
+* Tried out Gantt chart with current timestamps
+
+
+
+
+# Week 14
+### Monday August 21st, 2017
+*Updates: 
+* Added the run time when a process is clicked
+* Updated the mini timeline on the bottom to visualize the progress. So when this selected process is clicked, it will indicate where the entire experiment is up to when this process is completed
+![Fixed the issues:](https://matrix.org/_matrix/media/v1/download/matrix.org/MVGNskRFSSdnDtucCwlwXKSo)
+![Fixed the issues:](https://matrix.org/_matrix/media/v1/download/matrix.org/DeQNuazqhxTXTVnHKflQsQGm)
+
+
+### Tuesday August 22nd, 2017
+* Updates & Fixes:
+*  On sidebar, when a process is clicked, add total time it took to run
+*  If there is no timestamp, timeline will not show
+*  Fixed Timeline label cutoff due to screen size differences 
+*  Enhancements and bugs fixing
+
+
+### Thursday August 24th, 2017
+* Continue to work on make visualization works for digits json with multiple runs
+
+### Friday August 18th, 2017
+* Display timeline when “Show Timeline” Button is click
+
