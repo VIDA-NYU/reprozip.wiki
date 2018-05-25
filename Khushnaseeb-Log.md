@@ -1,7 +1,7 @@
 On Fridays, please devote at least a half hour to reflect on the work you've done over the previous week. Please use this format:
 
 ## Week-1
-### Monday May 21, 2018
+### Monday, May 21, 2018
 * Took a Reprozip overview and tried unnpacking the digits-sklearn-opencv example on the local machine from the reprozip-examples repository.
 * Went through Reprozip developer doc and tried to understand how to write an unpacker. Reported a broken link in the documentation on the Dynamic discovery of Services and Plugins.
 
