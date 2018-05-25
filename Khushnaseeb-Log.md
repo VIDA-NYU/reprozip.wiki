@@ -10,8 +10,8 @@ What you've done during the week
 
 ### Tuesday, May 22, 2018
 * Went through the following links and videos to understand Containers and Docker
-  1. https://jvns.ca/blog/2016/10/10/what-even-is-a-container/ 
-  2. https://www.youtube.com/watch?v=EnJ7qX9fkcU
+  - https://jvns.ca/blog/2016/10/10/what-even-is-a-container/ 
+  - https://www.youtube.com/watch?v=EnJ7qX9fkcU
 
 ### Wednesday, May 23, 2018
 * Jumpstarted with the official Docker documentation to get hands-on on Docker.
@@ -25,8 +25,8 @@ What you've done during the week
 * Tried to get a basic understanding of Singularity via following videos:
   - https://www.youtube.com/watch?v=DA87Ba2dpNM
 * Tried to understand the key differences between Singularity and Docker and why the former is a good choice for HPC. Related links:
-  1. https://www.reddit.com/r/docker/comments/7y2yp2/why_is_singularity_used_as_opposed_to_docker_in/
-  2. http://geekyap.blogspot.com/2016/11/docker-vs-singularity-vs-shifter-in-hpc.html 
+  - https://www.reddit.com/r/docker/comments/7y2yp2/why_is_singularity_used_as_opposed_to_docker_in/
+  - http://geekyap.blogspot.com/2016/11/docker-vs-singularity-vs-shifter-in-hpc.html 
 * Went through Singularity official documentation to try out some examples.
 
 
