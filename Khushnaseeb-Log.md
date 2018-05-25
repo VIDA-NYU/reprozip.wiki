@@ -5,12 +5,11 @@ What you've done during the week
 * (can be a bulleted list or as detailed as you want).
 
 ### Monday May 21, 2018
-*Took a Reprozip overview
-*Unpacked the digits-sklearn-opencv example on the local machine from the reprozip-examples repository.
+* Took a Reprozip overview and tried unnpacking the digits-sklearn-opencv example on the local machine from the reprozip-examples repository.
 * Went through Reprozip developer doc and tried to understand how to write an unpacker. Reported a broken link in the documentation on the Dynamic discovery of Services and Plugins.
 
 ### Tuesday, May 22, 2018
-*Went through the following links and videos to understand Containers and Docker
+* Went through the following links and videos to understand Containers and Docker
 1. https://jvns.ca/blog/2016/10/10/what-even-is-a-container/ 
 2. https://www.youtube.com/watch?v=EnJ7qX9fkcU
 
