@@ -26,6 +26,24 @@ On Fridays, please devote at least a half hour to reflect on the work you've don
   - http://geekyap.blogspot.com/2016/11/docker-vs-singularity-vs-shifter-in-hpc.html 
 * Went through Singularity official documentation to try out some examples.
 
+## Week-2
+### Tuesday, May 22, 2018
+* Jump started with Singularity official documentation to try out the following
+  - building a singularity container image fro docker, shub, and directory
+  - building a writable image
+  - Understanding and writing a singularity recipe file
+  - Understanding the singularity workflow and building apps
+  - creating and running singularity services/instances
+
+### Wednesday, May 23, 2018
+* Making persistent singularity overlays and learning how to bind mounts and paths to enable read and write files on the host system from within the container.
+* learned how to make singularity apps and how they share environment variables
+* understanding singularity's environment variables 
+* had a discussion to come with a design to leverage singularity for reprozip:
+  -- reproducing singularity image directory from reperozip by adding additional singularity files 
+  --- using app structure in singularity  for replicating runs in reprozip
+
+
 
 
 
