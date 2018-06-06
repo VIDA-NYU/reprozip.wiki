@@ -10,6 +10,7 @@ What you've done during the week
 
 # Monday, June 4, 2018
 
-Learned more about ReproZip by going through overview video and overall documentation. Picked up unpacking examples - digits-sklearn-opencv and bus-vis, applied them using the terminal as well as the GUI interface, to better understand the requirements.
+* Learned more about ReproZip by going through overview video and overall documentation.
+* Picked up unpacking examples - digits-sklearn-opencv and bus-vis, applied them using the terminal as well as the GUI interface, to better understand the requirements.
 
  
