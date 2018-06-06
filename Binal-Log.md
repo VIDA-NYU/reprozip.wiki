@@ -6,4 +6,4 @@ What you've done during the week
 
 ***
 
-# # # ## ### ### # Week 1 
+# Week 1 
