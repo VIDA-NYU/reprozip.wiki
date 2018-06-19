@@ -39,10 +39,10 @@ What you've done during the week
 * Finalised on using Tkinter for the Packing GUI for Reprozip 
 
 ### Thursday, June 14, 2018 
-# Revised the mock-up and it can be seen at - https://pr.to/SZ441V/
-# Went through Tkinter docs and tutorials to get a better  idea
+* Revised the mock-up and it can be seen at - https://pr.to/SZ441V/
+* Went through Tkinter docs and tutorials to get a better  idea
 
 ### Friday, June 15, 2018 
-# Started working on the first window for the first step - Trace. 
+* Started working on the first window for the first step - Trace. 
 
  
