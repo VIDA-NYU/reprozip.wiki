@@ -36,7 +36,7 @@ What you've done during the week
 
 ### Wednesday, June 13, 2018 and Thursday, June 14, 2018
 * Made some more changes to the mock-up, so as to make it most convenient for a user to use Packing GUI without any hassle. 
-* Prepared the mockup below 
+* Prepared the finalised mock-up - https://pr.to/SZ441V/
 
 
  
