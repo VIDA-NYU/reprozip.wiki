@@ -34,9 +34,15 @@ What you've done during the week
 * Prepared a Mock-up of the GUI with proto.io and discussed the Mock-Up with the team
 * Noted added features like - having a browse button so as to specify the executable, showing the size of the RPZ file before and after packing, adding customizations options such as renaming input/output files, adding/removing files.
 
-### Wednesday, June 13, 2018 and Thursday, June 14, 2018
+### Wednesday, June 13, 2018 
 * Made some more changes to the mock-up, so as to make it most convenient for a user to use Packing GUI without any hassle. 
-* Prepared the finalised mock-up - https://pr.to/SZ441V/
+* Finalised on using Tkinter for the Packing GUI for Reprozip 
 
+### Thursday, June 14, 2018 
+# Revised the mock-up and it can be seen at - https://pr.to/SZ441V/
+# Went through Tkinter docs and tutorials to get a better  idea
+
+### Friday, June 15, 2018 
+# Started working on the first window for the first step - Trace. 
 
  
