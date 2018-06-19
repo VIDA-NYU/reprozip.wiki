@@ -18,5 +18,20 @@ What you've done during the week
 * Started working with packing for digits-sklearn-OpenCV and bus-vis using demo VMs and got a hands-on on steps involved in packing and what could be added to the packing GUI.
 * While testing the demo VM, reported one of the broken demo VM with the name "dev".
 
+### Wednesday, June 6, 2018
+
+* Made a draft of the step by step processes that should be involved in the packing GUI. Broke them down into 3 basic steps - 1. Tracing 2.Editing Configuration files 3.Packing. 
+* Researched about the Tkinter and pyQT. Since, although pyQT offers a wide range of widgets and customizations, it is massive and has dependency issues. 
+
+### Friday, June 8, 2018
+* In the Friday meeting, discussed the draft for Reprozip Packing GUI and noted down the changes to be done. 
+
+# Week 2
+
+### Tuesday, June 12, 2018
+* Prepared a Mock-up of the GUI with proto.io and discussed the Mock-Up with the team
+* Noted added features like - having a browse button so as to specify the executable, showing the size of the RPZ file before and after packing, adding customizations options such as renaming input/output files, adding/removing files.
+
+### Wednesday, June 13, 2018
 
  
