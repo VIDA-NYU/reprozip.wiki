@@ -34,4 +34,10 @@ What you've done during the week
  * Linked Browse to enable the user to set the working directory
  * While providing an entry to run a command would work for python scripts when we want to run an application like running a web server setting a default program to run wouldn't work. 
  * Discussed the problem and finalized to have a native Linux terminal.
- * With this, also decided to have an entry to accept arguments for command line arguments from the user, so that it's easy to trace.
+ * With this, also decided to have an entry to accept arguments for command line arguments from the user, so that it's easy to keep a track.
+
+# Week 4
+ * Started working on the second window, to add more runs.
+ * Added a list box to display the existing runs and button to add another run.
+ * Initially, had a little bug with the variable storing the run name, since we are destroying the previous window, it was destroyed as well. 
+ * Finally, finished the add run window.
