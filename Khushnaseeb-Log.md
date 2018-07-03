@@ -63,7 +63,7 @@ On Fridays, please devote at least a half hour to reflect on the work you've don
 ### Monday, June 25, 2018 - Tuesday, June 26, 2018
 * Tried to make the singularity image for the reprozip package in the TAR format.
 ### Wednesday, June 27, 2018
-* Successfully used Singularity's app feature to emulate multiple runs in a reprozip package for example in digits_sklearn_openc.rpz example - two separate apps for classification and prediction both which can be run independently( but in order, if no dependencies are present)
+* Successfully used Singularity's app feature to emulate multiple runs in a reprozip package for example in digits_sklearn_openc.rpz example - two separate apps for classification and prediction both which can be run independently (but in order, if no dependencies are present)
 
 ## Week-7
 ### Monday, July 02, 2018 - Tuesday, July 03, 2018
