@@ -27,7 +27,7 @@ On Fridays, please devote at least a half hour to reflect on the work you've don
 * Went through Singularity official documentation to try out some examples.
 
 ## Week-2
-### Tuesday, May 22, 2018
+### Tuesday, May 29, 2018
 * Jump started with Singularity official documentation to try out the following
   - building a singularity container image fro docker, shub, and directory
   - building a writable image
@@ -35,7 +35,7 @@ On Fridays, please devote at least a half hour to reflect on the work you've don
   - Understanding the singularity workflow and building apps
   - creating and running singularity services/instances
 
-### Wednesday, May 23, 2018
+### Wednesday, May 31, 2018
 * Making persistent singularity overlays and learning how to bind mounts and paths to enable read and write files on the host system from within the container.
 * learned how to make singularity apps and how they share environment variables
 * understanding singularity's environment variables 
@@ -43,10 +43,28 @@ On Fridays, please devote at least a half hour to reflect on the work you've don
   -- reproducing singularity image directory from reperozip by adding additional singularity files 
   --- using app structure in singularity  for replicating runs in reprozip
 
+## Week-3
+### Monday, June 04, 2018 - Wednesday, June 06, 2018
+* Made and ran a singularity image by hand from a reprozip package in a sandbox format.
 
+## Week-4
+### Monday, June 11, 2018 - Tuesday, June 12, 2018
+* Wrote a bash script to automatically create and run the singularity image for a single run reprozip package 
+### Wednesday, June 13, 2018
+* Tried emulating multiple runs via singularity apps feature. 
 
+## Week-5
+### Monday, June 18, 2018
+* Converted the bash script to python.
+### Tuesday, June 19, 2018 - Wednesday, June 20, 2018
+* Modified the script for multiple runs feature (without using singularity apps) and successfully tested it on digits_sklearn_opencv.rpz package.
 
+## Week-6
+### Monday, June 25, 2018 - Tuesday, June 26, 2018
+* Tried to make the singularity image for the reprozip package in the TAR format.
+### Wednesday, June 27, 2018
+* Successfully used Singularity's app feature to emulate multiple runs in a reprozip package for example in digits_sklearn_openc.rpz example - two separate apps for classification and prediction both which can be run independently( but in order, if no dependencies are present)
 
-
-
-
+## Week-7
+### Monday, July 02, 2018 - Tuesday, July 03, 2018
+* Successfully wrote a script to automatically create and run the singularity image for the reprozip package in a tar format.
