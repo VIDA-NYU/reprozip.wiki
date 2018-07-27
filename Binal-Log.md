@@ -99,4 +99,7 @@ What you've done during the week
 
  * Started working on the next step, integrating a terminal to the GUI so that user can see the results and in the case of programs like running a web server communicate directly with the terminal. 
  * Thanks to Remi, used some part of reprounzip interface code for integrating to a native Linux terminal. 
+ * Added few more widgets for selecting the working directory and the script and placed a browse button for selecting both.
  * Initially, the terminal was not working, made a few changes in accordance to python 2.7 changing the stdin as pipe and the way arguments were passed so as to incorporate a list of arguments passed by the user.
+ * Now, we can successfully pass arguments to the entry box and on clicking on the trace button, the command is executed and native Linux terminal shows up.
+ * Was not very sure about the other selections to offer on the First Window, so discussed the same at the Friday meeting and decided to have an option for setting an option for selsecting which command needed to run like python 3 or maybe some specific environment. 
