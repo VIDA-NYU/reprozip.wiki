@@ -93,6 +93,8 @@ What you've done during the week
  * Fixed the version changes so that it is compatible with both.
  * Resubmitted the code for review.
 
+***
+
 # Week 9
 
  * Started working on the next step, integrating a terminal to the GUI so that user can see the results and in the case of programs like running a web server communicate directly with the terminal. 
