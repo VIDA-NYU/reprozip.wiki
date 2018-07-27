@@ -74,3 +74,27 @@ What you've done during the week
  * Discussed the same in Friday meeting
 
 ***
+
+# Week 7
+
+ * Finished with the treeview, children nodes to be selected before still remains an issue.
+ * Meanwhile, started working on the last window - Pack Window. 
+ * So that the user can provide his choice of name to the packed RPZ file. Added entry box to do the same.
+ * On clicking the pack button, we run the pack command for reprozip and pack the package with all the edited files and configurations.
+ * Made the Trace successfull label, which will first check if the package actually exists and then appear otherwise show a warning message saying, Something went wrong!. 
+
+***
+
+# Week 8 
+ 
+ * Up until now, developed the GUI on Mac OS, so to check if everything is compatible with Linux systems. Ran and tested the GUI.
+ * Found few issues because of the change in operating systems in terms of layout management and due to switch in python version.
+ * Fixed the layout issue using the Grid Manager, so as to have a proper division of widgets across all platforms.
+ * Fixed the version changes so that it is compatible with both.
+ * Resubmitted the code for review.
+
+# Week 9
+
+ * Started working on the next step, integrating a terminal to the GUI so that user can see the results and in the case of programs like running a web server communicate directly with the terminal. 
+ * Thanks to Remi, used some part of reprounzip interface code for integrating to a native Linux terminal. 
+ * Initially, the terminal was not working, made a few changes in accordance to python 2.7 changing the stdin as pipe and the way arguments were passed so as to incorporate a list of arguments passed by the user.
