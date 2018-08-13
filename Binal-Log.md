@@ -100,6 +100,28 @@ What you've done during the week
  * Started working on the next step, integrating a terminal to the GUI so that user can see the results and in the case of programs like running a web server communicate directly with the terminal. 
  * Thanks to Remi, used some part of reprounzip interface code for integrating to a native Linux terminal. 
  * Added few more widgets for selecting the working directory and the script and placed a browse button for selecting both.
- * Initially, the terminal was not working, made a few changes in accordance to python 2.7 changing the stdin as pipe and the way arguments were passed so as to incorporate a list of arguments passed by the user.
+ * Initially, the terminal was not working, reproted an error - stdin - DEVNULL, made a few changes in accordance to python 2.7 changing the stdin as pipe and the way arguments were passed so as to incorporate a list of arguments passed by the user.
  * Now, we can successfully pass arguments to the entry box and on clicking on the trace button, the command is executed and native Linux terminal shows up.
- * Was not very sure about the other selections to offer on the First Window, so discussed the same at the Friday meeting and decided to have an option for setting an option for selsecting which command needed to run like python 3 or maybe some specific environment. 
+ * Was not very sure about the other selections to offer on the First Window, so discussed the same at the Friday meeting and decided to have an option for setting an option for selecting which command needed to run like python 3 or maybe some specific environment. 
+
+
+***
+
+# Week 10
+
+ * As discussed in the Friday meeting, started working on the first frame - Trace Window, by adding in command/executable that the user wants to run after naming the script. 
+ * Successfully, added the Label widget and the browse button to select the command/executable.
+ * The team suggested, it would be better if we also give users an option to directly type the command, since sometimes it gets tedious to go through the same path. Made a few changes, and added an entry box.
+ * Also, made a change in the EditConfigurationWindow, instead of writing changes every time a user modifies the input and output files, wrote it at once after the frame is changed.
+ * While testing the gui, came across one bug, if the user already has a .reprozip-trace folder in the current working directory, the konsole in linux when run "reprozip trace" asks if they want to delete, append or continue, discussed the same in the weekly meeting.
+
+***
+
+# Week 11 
+ 
+ * With the team, concluded that its best, to offer a kind of warning box as the user opens the Gui if a .reprozip-trace already exists and of he wants to delete it or append to it. 
+ * Added the warning box with the Delete and Append button. Also, linked the Append button directly to the Add Run Window, since user would be adding a run.  
+ * Also, to increase the efficiency, initialized a file object in the master window, so that it can collect data across all the frames and once the pack button is pressed, dumped the changes to the yaml file. 
+ * While working on Pack window, added a precautionary measure, to pre-check if the user provided RPZ package named file already exists in the working directory. If in case, that happens, we show them a warning message saying, Package with the same name already exists. 
+ 
+***
