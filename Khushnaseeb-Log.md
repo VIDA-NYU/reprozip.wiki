@@ -77,8 +77,8 @@ On Fridays, please devote at least a half hour to reflect on the work you've don
 ## Week-9
 ### Monday, July 15, 2018 - Thursday, July 18, 2018
 * Reimplemented the tar functionality: 
-- removed any files that were generated on disk. Wrote code for creating everything in memory and adding the contents as a file to the tar file using BytesIO.
-- Added empty folders directly to the tar file without having the need of them on the disk.
+  - removed any files that were generated on disk. Wrote code for creating everything in memory and adding the contents as a file to the tar file using BytesIO.
+  - Added empty folders directly to the tar file without having the need of them on the disk.
 
 ## Week-10
 ### Monday, July 22, 2018 - Tuesday, July 23, 2018
