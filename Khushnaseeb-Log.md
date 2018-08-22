@@ -70,30 +70,30 @@ On Fridays, please devote at least a half hour to reflect on the work you've don
 * Successfully wrote a script to automatically create and run the singularity image for the reprozip package in a tar format.
 * Tested the script on various packages - single and multiple runs.
 
-### Week-8
+## Week-8
 ### Monday, July 08, 2018 - Wednesday, July 10, 2018
 * Submitted for code review and implemented code review changes
 
-### Week-9
+## Week-9
 ### Monday, July 15, 2018 - Thursday, July 18, 2018
-** Reimplemented the tar functionality: 
-***removed any files that were generated on disk. Wrote code for creating everything in memory and adding the contents as a file to the tar file using BytesIO.
-*** Added empty folders directly to the tar file without having the need of them on the disk.
+* Reimplemented the tar functionality: 
+-removed any files that were generated on disk. Wrote code for creating everything in memory and adding the contents as a file to the tar file using BytesIO.
+-Added empty folders directly to the tar file without having the need of them on the disk.
 
-### Week-10
+## Week-10
 ### Monday, July 22, 2018 - Tuesday, July 23, 2018
-** Added the functionality of running the tar image of multiple runs directly and not just running the individual run as an app. This allows one to upload the singularity image of singularity hub and run without the reprozop unpacker script.
+* Added the functionality of running the tar image of multiple runs directly and not just running the individual run as an app. This allows one to upload the singularity image of singularity hub and run without the reprozop unpacker script.
 
-### Week-11
+## Week-11
 ### Monday, July 29, 2018 - Tuesday, July 30, 2018
 * Tested the unpacker ( both single and multiple run) on HPC and it worked!
 
-### Week-12
+## Week-12
 ### Monday, Aug 05, 2018 - Wednesday, Aug 07, 2018
 *  Fixed the upload and download issue - now able to download/upload to the singularity image from anywhere to the host to anywhere in the container and vice versa.
 * Removed manual adding of bin/sh. Added the functionality to download the busybox url in memory and then add it as a file to the tar file.
 
-### Week-13
+## Week-13
 ### Monday, Aug 12, 2018 - Thursday, Aug 16, 2018
 * Understanding MPI and how MPI applications run with singularity. Tried running a reprozip package with MPI.
 * Documented singularity unpacker for future use with reprozip.
